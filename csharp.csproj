@@ -21,4 +21,9 @@
     <None Include="LICENSE" Pack="true" PackagePath="\"/>
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="tests/**" />
+    <None Remove="tests/**" />
+  </ItemGroup>
+
 </Project>
