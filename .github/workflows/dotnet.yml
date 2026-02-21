@@ -19,11 +19,7 @@ jobs:
     - name: Setup .NET
       uses: actions/setup-dotnet@v4
       with:
-<<<<<<< HEAD
         dotnet-version: 9.0.x
-=======
-        dotnet-version: 8.0.x
->>>>>>> 6eed1906a73bf8421d667ee69bcbea4a15cbdc9f
     - name: Restore dependencies
       run: dotnet restore
     - name: Build
